@@ -1,0 +1,21 @@
+node_modules/
+.next/
+out/
+build/
+.env*
+.env.local
+*.log
+.DS_Store
+*.pem
+dist/
+coverage/
+
+# local assistant files
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.codex/
+.impeccable/
+.taste-skill/
